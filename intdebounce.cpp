@@ -239,6 +239,7 @@ isrcallback41
 
 void intdebounce::setupPin(uint8_t pin,  std::function<void(void)> func )
 {
+    if (pin >= 42) return;
     pinMode(pin,INPUT_PULLUP);
     attachInterrupt(digitalPinToInterrupt(pin),isrcallback[pin],CHANGE);
     callbackMap[pin] = func;
@@ -247,6 +248,7 @@ void intdebounce::setupPin(uint8_t pin,  std::function<void(void)> func )
 
 void intdebounce::setupPin(uint8_t pin,  std::function<void(void)> func, uint64_t delay)
 {
+    if (pin >= 42) return;
     pinMode(pin,INPUT_PULLUP);
     attachInterrupt(digitalPinToInterrupt(pin),isrcallback[pin],CHANGE);
     callbackMap[pin] = func;
