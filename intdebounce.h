@@ -1,6 +1,7 @@
 #ifndef _INTDEBOUNCE_H_
 #define _INTDEBOUNCE_H_
 
+#define INTDEBOUNCE_MAX_PINS 42
 
 #include <map>
 #include <string>
