@@ -256,7 +256,7 @@ void intdebounce::setupPin(uint8_t pin,  std::function<void(void)> func, uint64_
 
 int intdebounce::setupTimer(std::function<void(void)> func, timer_type_t tType) 
 {
-    setupTimer(func,tType,100);
+    return setupTimer(func,tType,100);
 }
 int intdebounce::setupTimer(std::function<void(void)> func, timer_type_t tType, uint64_t delay)
 {
